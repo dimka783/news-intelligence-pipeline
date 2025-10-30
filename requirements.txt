@@ -1,0 +1,11 @@
+trafilatura
+feedparser
+beautifulsoup4
+lxml
+scikit-learn
+networkx
+uvicorn
+fastapi
+pydantic
+python-dateutil
+pandas
